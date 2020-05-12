@@ -39,7 +39,7 @@ Now, checkout your own develop branch and rebase the upstream repo's develop bra
 ```shell
 # Checkout your develop branch and rebase upstream
 git checkout develop
-git pull --rebase upstream/develop
+git pull --rebase upstream develop
 ```
 
 If there are no unique commits on the local develop branch, git will simply perform a fast-forward. However, if you have been making changes on develop (in the vast majority of cases you probably shouldn't be - [see the next section](#doing-your-work), you may have to deal with conflicts. When doing so, be careful to respect the changes made upstream.
@@ -82,7 +82,7 @@ If any commits have been made to the upstream develop branch, you should rebase 
 # Fetch upstream develop and rebase with your repo's develop branch
 git fetch upstream
 git checkout develop
-git pull --rebase upstream/develop
+git pull --rebase upstream develop
 
 # If there were any new commits, rebase your development branch
 git checkout feature/task-[create | add | remove | update]-name-of-task
