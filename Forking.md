@@ -34,7 +34,7 @@ git fetch upstream
 git branch -va
 ```
 
-Now, checkout your own develop branch and merge the upstream repo's develop branch:
+Now, checkout your own develop branch and rebase the upstream repo's develop branch:
 
 ```shell
 # Checkout your develop branch and rebase upstream
@@ -74,7 +74,7 @@ Now, go to town hacking away and making whatever changes you want to.
 
 ### Cleaning Up Your Work
 
-Prior to submitting your pull request, you might want to do a few things to clean up your branch and make it as simple as possible for the original repo's maintainer to test, accept, and merge your work.
+Prior to submitting your pull request, you might want to do a few things to clean up your branch and make it as simple as possible for the original repo's maintainer to test, accept, and rebase your work.
 
 If any commits have been made to the upstream develop branch, you should rebase your development branch so that merging it will be a simple fast-forward that won't require any conflict resolution work.
 
