@@ -12,7 +12,7 @@ DB_MYSQL_TYPE: mysql
 DB_MYSQL_USERNAME: smartboard@smartboard-mysql
 DOCKER_PASSWORD:
 DOCKER_USERNAME:
-REDIS_URL: redis://:jNX2h8EvZgRj780yHFFKhUjIWmwuXmUamy0ZCgG2V2U=@smartboard-redis.redis.cache.windows.net:6379
+REDIS_URL: redis://:TDrkFANPSfbK3EsInNuTWBPyf5vEV5KQ@redis-19159.c3.eu-west-1-1.ec2.cloud.redislabs.com:19159
 SERVER_PORT: 80
 SSH_KEY:
 SSH_PRIVATE_KEY:
