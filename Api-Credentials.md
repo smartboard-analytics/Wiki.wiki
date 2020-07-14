@@ -1,0 +1,19 @@
+```
+AZURE_CREDENTIALS: 
+DB_MYSQL_CACHE_DURATION: 0
+DB_MYSQL_DATABASE: smartboard
+DB_MYSQL_HOST: smartboard-mysql.mysql.database.azure.com
+DB_MYSQL_LOGGING: boolean
+DB_MYSQL_PASSWORD: Berncon123
+DB_MYSQL_PORT: 22
+DB_MYSQL_SSL: true
+DB_MYSQL_SYNCHRONIZE: boolean
+DB_MYSQL_TYPE: mysql
+DB_MYSQL_USERNAME: smartboard@smartboard-mysql
+DOCKER_PASSWORD:
+DOCKER_USERNAME:
+REDIS_URL: redis://:jNX2h8EvZgRj780yHFFKhUjIWmwuXmUamy0ZCgG2V2U=@smartboard-redis.redis.cache.windows.net:6379
+SERVER_PORT: 8001
+SSH_KEY:
+SSH_PRIVATE_KEY:
+```
